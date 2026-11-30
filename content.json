@@ -20,16 +20,56 @@
       },
       "dragDir": -1,
       "images": [
-        "assets/images/banana-mwv24ma1mgbo.jpg",
-        "assets/images/banana-mwv24mam5h74.jpg",
-        "assets/images/banana-mwv24mdbw3ud.jpg",
-        "assets/images/banana-mwv24mdpvu33.jpg",
-        "assets/images/banana-mwv24medu8zu.jpg",
-        "assets/images/banana-mwv24mf368u9.jpg",
-        "assets/images/banana-mx387wqc484a.jpg",
-        "assets/images/banana-mx387wqtv7ji.jpg",
-        "assets/images/banana-mx387wrb32gg.jpg",
-        "assets/images/banana-mx387wruklnj.jpg"
+        {
+          "src": "assets/images/banana-mwv24ma1mgbo.jpg",
+          "text": "Testo zoomato testo di descrizione ",
+          "link": "https://www.instagram.com/p/DfjrYfFi0l6/?hl=it"
+        },
+        {
+          "src": "assets/images/banana-mwv24mam5h74.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mwv24mdbw3ud.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mwv24mdpvu33.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mwv24medu8zu.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mwv24mf368u9.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mx387wqc484a.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mx387wqtv7ji.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mx387wrb32gg.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mx387wruklnj.jpg",
+          "text": "",
+          "link": ""
+        }
       ],
       "pageTitle": "",
       "pageSubtitle": "",
@@ -52,14 +92,46 @@
       },
       "dragDir": -1,
       "images": [
-        "assets/images/mela-mwv251zzfhd0.jpg",
-        "assets/images/mela-mwv25241w38g.jpg",
-        "assets/images/mela-mwv2524naqt9.jpg",
-        "assets/images/mela-mwv2525f50ho.jpg",
-        "assets/images/mela-mwv25264wiuv.jpg",
-        "assets/images/mela-mwv2526k5mwk.jpg",
-        "assets/images/mela-mwv25286svd1.jpg",
-        "assets/images/mela-mwv252b8wxvf.jpg"
+        {
+          "src": "assets/images/mela-mwv251zzfhd0.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/mela-mwv25241w38g.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/mela-mwv2524naqt9.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/mela-mwv2525f50ho.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/mela-mwv25264wiuv.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/mela-mwv2526k5mwk.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/mela-mwv25286svd1.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/mela-mwv252b8wxvf.jpg",
+          "text": "",
+          "link": ""
+        }
       ],
       "pageTitle": "",
       "pageSubtitle": "",
