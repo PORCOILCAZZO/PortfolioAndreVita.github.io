@@ -10,10 +10,11 @@
       "description": "comunity comunity bicicilelete bnici milano",
       "model": {
         "kind": "glb",
-        "src": "assets/models/banana-mx3btsoytuk3/scene.gltf",
+        "src": "assets/models/banana-mx3bxbfxxw46/scene.gltf",
         "name": "scene.gltf",
         "files": [
-          "assets/models/banana-mx3btsoytuk3/scene.gltf"
+          "assets/models/banana-mx3bxbfxxw46/scene.bin",
+          "assets/models/banana-mx3bxbfxxw46/scene.gltf"
         ]
       },
       "dragDir": -1,
