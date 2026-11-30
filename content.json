@@ -9,12 +9,11 @@
       "subtitle": "Cycling Community",
       "description": "In 2017 I funded CVB, the biggest cycling community in Milano",
       "model": {
-        "kind": "glb",
-        "src": "assets/models/banana-mx3bxbfxxw46/scene.gltf",
-        "name": "scene.gltf",
+        "kind": "logo",
+        "src": "assets/models/banana-mx3kd89ak3ns/png-logo-bianco-01.png",
+        "name": "png-logo-bianco-01.png",
         "files": [
-          "assets/models/banana-mx3bxbfxxw46/scene.bin",
-          "assets/models/banana-mx3bxbfxxw46/scene.gltf"
+          "assets/models/banana-mx3kd89ak3ns/png-logo-bianco-01.png"
         ]
       },
       "dragDir": -1,
