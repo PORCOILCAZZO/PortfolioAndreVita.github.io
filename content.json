@@ -6,8 +6,8 @@
     {
       "id": "banana",
       "title": "circon valley",
-      "subtitle": "comunità bici",
-      "description": "comunity comunity bicicilelete bnici milano",
+      "subtitle": "Cycling Community",
+      "description": "In 2017 I funded CVB, the biggest cycling community in Milano",
       "model": {
         "kind": "glb",
         "src": "assets/models/banana-mx3bxbfxxw46/scene.gltf",
@@ -72,7 +72,7 @@
       ],
       "pageTitle": "",
       "pageSubtitle": "",
-      "pageDescription": ""
+      "pageDescription": "Circonvalley Bikes is a Milan-based community of cyclists founded in 2017\nby me and other friends passionate about cycling. The community aims to\npromote “bike life” in the city. This is done in various ways: events, grouprides,\nrallies and lectures held in high schools over the years.\nMy tasks within the community are managerial and include the all-around communication\nof the group, from social to sponsor management, social media\nmanaging, graphic design, design and management. In 2026 the community\ncounts 600 cyclists of all ages who come to our events and our competitions\nand is always growing."
     },
     {
       "id": "mela",
