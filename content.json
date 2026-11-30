@@ -75,65 +75,78 @@
     },
     {
       "id": "mela",
-      "title": "casco poc",
-      "subtitle": "casco da bici",
-      "description": "è un casco raga è un casco se caschi caschi",
+      "title": "POLICRIT",
+      "subtitle": "Semi-professional cycling race",
+      "description": "POLICRIT has been the only cycling competition in Milano for the last three years",
       "model": {
-        "kind": "glb",
-        "src": "assets/models/mela-mwv23msbbysj/model.glb",
-        "name": "model.glb",
+        "kind": "logo",
+        "src": "assets/models/mela-mx3n3gjrd6f4/LOGO.png",
+        "name": "LOGO.png",
         "files": [
-          "assets/models/mela-mwv23msbbysj/model.glb",
-          "assets/models/mela-mwv23msbbysj/tex_u0_v0_diffuse.jpg",
-          "assets/models/mela-mwv23msbbysj/tex_u0_v0_normal.jpg"
+          "assets/models/mela-mx3n3gjrd6f4/LOGO.png"
         ]
       },
       "dragDir": -1,
       "images": [
         {
-          "src": "assets/images/mela-mwv251zzfhd0.jpg",
+          "src": "assets/images/mela-mx3n4ah17x15.jpg",
           "text": "",
-          "link": ""
+          "link": "https://www.instagram.com/policrit/?hl=it"
         },
         {
-          "src": "assets/images/mela-mwv25241w38g.jpg",
+          "src": "assets/images/mela-mx3n4qbth8ao.jpg",
           "text": "",
-          "link": ""
+          "link": "https://www.instagram.com/policrit/?hl=it"
         },
         {
-          "src": "assets/images/mela-mwv2524naqt9.jpg",
+          "src": "assets/images/mela-mx3n4qfqbi9u.jpg",
           "text": "",
-          "link": ""
+          "link": "https://www.instagram.com/policrit/?hl=it"
         },
         {
-          "src": "assets/images/mela-mwv2525f50ho.jpg",
+          "src": "assets/images/mela-mx3n4qj5rkzq.jpg",
           "text": "",
-          "link": ""
+          "link": "https://www.instagram.com/policrit/?hl=it"
         },
         {
-          "src": "assets/images/mela-mwv25264wiuv.jpg",
+          "src": "assets/images/mela-mx3n4qml68br.jpg",
           "text": "",
-          "link": ""
+          "link": "https://www.instagram.com/policrit/?hl=it"
         },
         {
-          "src": "assets/images/mela-mwv2526k5mwk.jpg",
+          "src": "assets/images/mela-mx3n4y5x2shm.jpg",
           "text": "",
-          "link": ""
+          "link": "https://www.instagram.com/policrit/?hl=it"
         },
         {
-          "src": "assets/images/mela-mwv25286svd1.jpg",
+          "src": "assets/images/mela-mx3n5kym3hey.jpg",
           "text": "",
-          "link": ""
+          "link": "https://www.instagram.com/policrit/?hl=it"
         },
         {
-          "src": "assets/images/mela-mwv252b8wxvf.jpg",
+          "src": "assets/images/mela-mx3n68vdlucf.jpg",
+          "text": "Met was among the main sponsors for the competition",
+          "link": "https://www.instagram.com/policrit/?hl=it"
+        },
+        {
+          "src": "assets/images/mela-mx3n6hgaodzx.jpg",
+          "text": "POLICRIT gained the patronage of both the municipality of Milan and Regione Lombardia",
+          "link": "https://www.instagram.com/policrit/?hl=it"
+        },
+        {
+          "src": "assets/images/mela-mx3n6sonh0i5.jpg",
           "text": "",
-          "link": ""
+          "link": "https://www.instagram.com/policrit/?hl=it"
+        },
+        {
+          "src": "assets/images/mela-mx3n6yesjeph.jpg",
+          "text": "",
+          "link": "https://www.instagram.com/policrit/?hl=it"
         }
       ],
       "pageTitle": "",
       "pageSubtitle": "",
-      "pageDescription": ""
+      "pageDescription": "POLICRIT is a cycling race in Milano. It started as a simple gathering\nand quickly became a fully regulated Criterium type race, with more\nthan 250 participants and a thousand spectators.\nMe and the team worked for six months to gather all the sponsors, prepare\nthe track, organize the safety features, print and prepare all the\nmaterial, manage the 80 volunteers, push the communication in sotial\nmedia, reach influencers and teams to ensure their presence, talk\nto the municipality, the police, the italian racing federation and more.\nThe race is at its third edition."
     }
   ],
   "contacts": {
