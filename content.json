@@ -141,25 +141,24 @@
   ],
   "contacts": {
     "title": "Contatti",
-    "note": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "note": "",
     "blocks": [
       {
-        "label": "Studio",
+        "label": "City",
         "lines": [
-          "Lorem ipsum dolor sit amet",
-          "consectetur adipiscing elit"
+          "Milano"
         ]
       },
       {
         "label": "Email",
         "lines": [
-          "lorem@ipsum.it"
+          "andreavitalidesign@gmail.com"
         ]
       },
       {
-        "label": "Telefono",
+        "label": "Linkedin",
         "lines": [
-          "+39 000 000 0000"
+          "https://www.linkedin.com/in/andrea-vitali-740183267/"
         ]
       }
     ]
