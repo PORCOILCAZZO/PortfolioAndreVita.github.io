@@ -10,10 +10,10 @@
       "description": "POLICRIT has been the only cycling competition in Milano for the last three years",
       "model": {
         "kind": "logo",
-        "src": "assets/models/mela-mx578x4ufy24/LOGO.png",
+        "src": "assets/models/mela-mx57ilx1h43q/LOGO.png",
         "name": "LOGO.png",
         "files": [
-          "assets/models/mela-mx578x4ufy24/LOGO.png"
+          "assets/models/mela-mx57ilx1h43q/LOGO.png"
         ]
       },
       "dragDir": -1,
@@ -85,10 +85,10 @@
       "description": "In 2017 I funded CVB, the biggest cycling community in Milano",
       "model": {
         "kind": "logo",
-        "src": "assets/models/banana-mx57bmgnf12k/booooooh.png",
+        "src": "assets/models/banana-mx57igq7ksrg/booooooh.png",
         "name": "booooooh.png",
         "files": [
-          "assets/models/banana-mx57bmgnf12k/booooooh.png"
+          "assets/models/banana-mx57igq7ksrg/booooooh.png"
         ]
       },
       "dragDir": -1,
