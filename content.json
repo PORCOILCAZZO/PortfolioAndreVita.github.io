@@ -144,12 +144,6 @@
     "note": "",
     "blocks": [
       {
-        "label": "City",
-        "lines": [
-          "Milano"
-        ]
-      },
-      {
         "label": "Email",
         "lines": [
           "andreavitalidesign@gmail.com"
@@ -159,6 +153,13 @@
         "label": "Linkedin",
         "lines": [
           "https://www.linkedin.com/in/andrea-vitali-740183267/"
+        ]
+      },
+      {
+        "label": "City",
+        "lines": [
+          "Milan, Italy",
+          "(but willing to move)"
         ]
       }
     ]
