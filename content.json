@@ -4,66 +4,16 @@
   },
   "projects": [
     {
-      "id": "banana",
-      "title": "circon valley",
-      "subtitle": "Cycling Community",
-      "description": "In 2017 I funded CVB, the biggest cycling community in Milano",
-      "model": {
-        "kind": "logo",
-        "src": "assets/models/banana-mx3l4h8a5ffx/vett-cvb-blurosso.png",
-        "name": "vett-cvb-blurosso.png",
-        "files": [
-          "assets/models/banana-mx3l4h8a5ffx/vett-cvb-blurosso.png"
-        ]
-      },
-      "dragDir": -1,
-      "images": [
-        {
-          "src": "assets/images/banana-mwv24ma1mgbo.jpg",
-          "text": "The poster for one of the introductory group rides.",
-          "link": "https://www.instagram.com/p/DfjrYfFi0l6/?hl=it"
-        },
-        {
-          "src": "assets/images/banana-mwv24mf368u9.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/banana-mx387wruklnj.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/banana-mx3ppo3de4iv.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/banana-mx3ppo3wgs5q.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/banana-mx3ppyqmy1e4.jpg",
-          "text": "",
-          "link": ""
-        }
-      ],
-      "pageTitle": "",
-      "pageSubtitle": "",
-      "pageDescription": "Circonvalley Bikes is a Milan-based community of cyclists founded in 2017\nby me and other friends passionate about cycling. The community aims to\npromote “bike life” in the city. This is done in various ways: events, grouprides,\nrallies and lectures held in high schools over the years.\nMy tasks within the community are of a managerial nature and include the all-around communication\nof the group, from social to sponsor management, social media\nmanaging, graphic design, design and management. In 2026 the community\ncounts 600 cyclists of all ages who come to our events and our competitions\nand is always growing."
-    },
-    {
       "id": "mela",
       "title": "POLICRIT",
       "subtitle": "Semi-professional cycling race",
       "description": "POLICRIT has been the only cycling competition in Milano for the last three years",
       "model": {
         "kind": "logo",
-        "src": "assets/models/mela-mx3n3gjrd6f4/LOGO.png",
+        "src": "assets/models/mela-mx4zw8x676io/LOGO.png",
         "name": "LOGO.png",
         "files": [
-          "assets/models/mela-mx3n3gjrd6f4/LOGO.png"
+          "assets/models/mela-mx4zw8x676io/LOGO.png"
         ]
       },
       "dragDir": -1,
@@ -127,6 +77,56 @@
       "pageTitle": "",
       "pageSubtitle": "",
       "pageDescription": "POLICRIT is a cycling race in Milano. \nIt started as a simple gathering\nand quickly became a fully regulated Criterium type race, with more\nthan 250 participants and a thousand spectators.\nMe and the team worked for six months to gather all the sponsors, prepare\nthe track, organize the safety features, print and prepare all the\nmaterial, manage the 80 volunteers, push the communication in social\nmedia, reach influencers and teams to ensure their presence, talk\nto the municipality, the police, the italian racing federation and more.\nThe race is at its third edition.\n\nAs the art director and communication manager of POLICRIT I\nhad to devise all the branding aspects, the communication target,\nbrand deals, athletes deals, influencer deals, printing of the physical\nmaterials and their quality check.\nOn the race day I not only had to coordinate all the volunteers to\ncorrectly follow the guidelines to lay the printed materials but also\ncoordinate the photographers and videomakers to correctly and\nfully picture the race."
+    },
+    {
+      "id": "banana",
+      "title": "circon valley",
+      "subtitle": "Cycling Community",
+      "description": "In 2017 I funded CVB, the biggest cycling community in Milano",
+      "model": {
+        "kind": "logo",
+        "src": "assets/models/banana-mx4zw4479ho0/verdeeeeee.png",
+        "name": "verdeeeeee.png",
+        "files": [
+          "assets/models/banana-mx4zw4479ho0/verdeeeeee.png"
+        ]
+      },
+      "dragDir": -1,
+      "images": [
+        {
+          "src": "assets/images/banana-mwv24ma1mgbo.jpg",
+          "text": "The poster for one of the introductory group rides.",
+          "link": "https://www.instagram.com/p/DfjrYfFi0l6/?hl=it"
+        },
+        {
+          "src": "assets/images/banana-mwv24mf368u9.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mx387wruklnj.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mx3ppo3de4iv.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mx3ppo3wgs5q.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/banana-mx3ppyqmy1e4.jpg",
+          "text": "",
+          "link": ""
+        }
+      ],
+      "pageTitle": "",
+      "pageSubtitle": "",
+      "pageDescription": "Circonvalley Bikes is a Milan-based community of cyclists founded in 2017\nby me and other friends passionate about cycling. The community aims to\npromote “bike life” in the city. This is done in various ways: events, grouprides,\nrallies and lectures held in high schools over the years.\nMy tasks within the community are of a managerial nature and include the all-around communication\nof the group, from social to sponsor management, social media\nmanaging, graphic design, design and management. In 2026 the community\ncounts 600 cyclists of all ages who come to our events and our competitions\nand is always growing."
     }
   ],
   "contacts": {
